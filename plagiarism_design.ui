@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x><y>0</y><width>700</width><height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Проверка на антиплагиат</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QLabel" name="thresholdLabel">
+        <property name="text">
+         <string>Порог срабатывания (%):</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QDoubleSpinBox" name="thresholdSpinBox">
+        <property name="minimum">
+         <double>0.00</double>
+        </property>
+        <property name="maximum">
+         <double>100.00</double>
+        </property>
+        <property name="singleStep">
+         <double>5.00</double>
+        </property>
+        <property name="value">
+         <double>70.00</double>
+        </property>
+        <property name="suffix">
+         <string>%</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QLabel" name="text1Label">
+      <property name="text">
+       <string>Текст 1:</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTextEdit" name="textEdit1">
+      <property name="placeholderText">
+       <string>Введите первый текст для сравнения...</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="text2Label">
+      <property name="text">
+       <string>Текст 2:</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTextEdit" name="textEdit2">
+      <property name="placeholderText">
+       <string>Введите второй текст для сравнения...</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="compareButton">
+      <property name="text">
+       <string>Сравнить тексты</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
